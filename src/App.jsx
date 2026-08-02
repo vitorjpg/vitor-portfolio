@@ -41,7 +41,7 @@ function App() {
       {/* --- MENU / NAVBAR --- */}
       <nav className="fixed top-0 w-full z-50 bg-[#0a0a0c]/80 backdrop-blur-md border-b border-white/5 px-6 py-4">
         <div className="max-w-7xl mx-auto flex justify-between items-center">
-          <div className="text-2xl font-black text-blue-600 italic">VH</div>
+          <div className="text-2xl font-black text-blue-600 italic">VT</div>
           <div className="hidden md:flex gap-8 text-sm font-bold text-gray-400">
             <a href="#servicos" className="hover:text-white transition-colors">Serviços</a>
             <a href="#projetos" className="hover:text-white transition-colors">Projetos</a>
